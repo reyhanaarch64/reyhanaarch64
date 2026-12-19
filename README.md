@@ -7,6 +7,8 @@
 I make software across **web**, **Android**, **developer tools**, and **programming languages**.
 I like turning curious ideas into practical things people can use.
 
+> *Loneliness has brought me this far; curiosity keeps me going.*
+
 [![Email](https://img.shields.io/badge/Email-rehanalok99.0%40gmail.com-333333?style=flat-square&logo=gmail&logoColor=white)](mailto:rehanalok99.0@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-rhnardiansh__-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/rhnardiansh_)
 [![TikTok](https://img.shields.io/badge/TikTok-rhnardiansh__-111111?style=flat-square&logo=tiktok&logoColor=white)](https://www.tiktok.com/@rhnardiansh_)
